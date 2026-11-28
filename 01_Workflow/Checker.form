@@ -1,0 +1,97 @@
+{
+  "components": [
+    {
+      "text": "# Checker – Review Proposal\n\nBiểu mẫu kiểm tra và phê duyệt đề xuất",
+      "type": "text",
+      "layout": {
+        "row": "Row_04sh4q8",
+        "columns": null
+      },
+      "id": "Field_1ajh72s"
+    },
+    {
+      "label": "Exception ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0yxsqtm",
+        "columns": null
+      },
+      "id": "Field_1pqexxj",
+      "key": "exceptionId",
+      "description": "Mã ngoại lệ cần kiểm tra",
+      "readonly": true
+    },
+    {
+      "label": "Proposed Resolution",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1ugdn89",
+        "columns": null
+      },
+      "id": "Field_1b2hu1a",
+      "key": "proposal",
+      "description": "Đề xuất xử lý của Maker",
+      "readonly": true
+    },
+    {
+      "label": "Reason",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_0zf2wqr",
+        "columns": null
+      },
+      "id": "Field_02j9caj",
+      "key": "reason",
+      "description": "Lý do đề xuất của Maker",
+      "readonly": true
+    },
+    {
+      "label": "Evidence Reference",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_185gpsc",
+        "columns": null
+      },
+      "id": "Field_1gw1sb2",
+      "key": "evidenceRef",
+      "description": "Mã tham chiếu bằng chứng của Maker",
+      "readonly": true
+    },
+    {
+      "label": "Approve Proposal",
+      "type": "checkbox",
+      "layout": {
+        "row": "Row_1ov7kx8",
+        "columns": null
+      },
+      "id": "Field_0bpyf08",
+      "key": "approved",
+      "description": "Tích để phê duyệt, bỏ tích để từ chối"
+    },
+    {
+      "label": "Checker Comment",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1dr2wku",
+        "columns": null
+      },
+      "id": "Field_0beqyah",
+      "key": "checkerComment",
+      "description": "Nhập nhận xét hoặc lý do từ chối",
+      "validate": {
+        "required": true,
+        "minLength": "5",
+        "maxLength": "1000"
+      }
+    }
+  ],
+  "type": "default",
+  "id": "checker_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.53.0"
+  },
+  "schemaVersion": 19
+}

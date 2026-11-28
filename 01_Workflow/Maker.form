@@ -1,0 +1,80 @@
+{
+  "components": [
+    {
+      "text": "#  Maker – Resolution Proposal\n\nBiểu mẫu đề xuất xử lý ngoại lệ",
+      "type": "text",
+      "layout": {
+        "row": "Row_17lxj6u",
+        "columns": null
+      },
+      "id": "Field_11ubjv8"
+    },
+    {
+      "label": "Exception ID",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0g0zkj7",
+        "columns": null
+      },
+      "id": "Field_0w0b7ce",
+      "key": "exceptionId",
+      "readonly": true,
+      "description": "Mã ngoại lệ cần xử lý"
+    },
+    {
+      "label": "Proposed Resolution",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1u7nm6i",
+        "columns": null
+      },
+      "id": "Field_1gv68f0",
+      "key": "proposal",
+      "description": "Nhập đề xuất xử lý ngoại lệ",
+      "validate": {
+        "required": true,
+        "minLength": "5",
+        "maxLength": "10000"
+      }
+    },
+    {
+      "label": "Reason",
+      "type": "textarea",
+      "layout": {
+        "row": "Row_1aofmvu",
+        "columns": null
+      },
+      "id": "Field_0l7qcg1",
+      "key": "reason",
+      "description": "Nhập lý do đề xuất phương án xử lý",
+      "validate": {
+        "required": true,
+        "minLength": "5",
+        "maxLength": "1000"
+      }
+    },
+    {
+      "label": "Evidence Reference",
+      "type": "textfield",
+      "layout": {
+        "row": "Row_0qqwpuk",
+        "columns": null
+      },
+      "id": "Field_1n9upit",
+      "key": "evidenceRef",
+      "description": "Nhập mã tham chiếu bằng chứng",
+      "validate": {
+        "required": true
+      }
+    }
+  ],
+  "type": "default",
+  "id": "maker_form",
+  "executionPlatform": "Camunda Cloud",
+  "executionPlatformVersion": "8.10.0",
+  "exporter": {
+    "name": "Camunda Modeler",
+    "version": "5.53.0"
+  },
+  "schemaVersion": 19
+}

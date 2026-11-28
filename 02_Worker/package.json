@@ -1,0 +1,19 @@
+{
+    "name": "camunda8-technical-spike-worker",
+    "version": "1.0.0",
+    "description": "Camunda 8 Technical Spike PoC",
+    "private": true,
+    "main": "worker.js",
+    "type": "module",
+    "scripts": {
+        "start": "node worker.js",
+        "check": "node --check worker.js"
+    },
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "@camunda8/orchestration-cluster-api": "^10.1.0",
+        "dotenv": "^18.0.10"
+    }
+}
